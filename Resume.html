@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hardik Ganatra - Resume</title>
+    <style>
+        body {
+            font-family: "Inter", Arial, sans-serif;
+            background-color: #f5f7fa;
+            color: #1e293b;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Export button styling */
+        #exportPDF {
+            background-color: #1e293b;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            margin: 20px;
+            float: right;
+        }
+
+        #exportPDF:hover {
+            background-color: #334155;
+        }
+
+        .container {
+            max-width: 1000px;
+            background: #fff;
+            margin: 40px auto;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        header {
+            background-color: #1e293b;
+            color: #fff;
+            padding: 30px 40px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+            letter-spacing: 0.5px;
+        }
+
+        header h2 {
+            margin: 5px 0 15px;
+            font-weight: 400;
+            color: #cbd5e1;
+            font-size: 18px;
+        }
+
+        .contact {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            font-size: 14px;
+            color: #e2e8f0;
+        }
+
+        .contact span {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        main {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 25px;
+            padding: 30px 40px;
+        }
+
+        h3 {
+            font-size: 18px;
+            color: #0f172a;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 4px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .work-section h4 {
+            margin: 0;
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .work-section p {
+            margin: 3px 0 8px;
+            font-size: 14px;
+            color: #475569;
+        }
+
+        ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        ul li {
+            margin-bottom: 10px;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        strong {
+            color: #0f172a;
+        }
+
+        .right-column div {
+            background-color: #f8fafc;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .tag {
+            display: inline-block;
+            background-color: #e2e8f0;
+            color: #0f172a;
+            border-radius: 20px;
+            padding: 5px 12px;
+            font-size: 13px;
+            margin: 4px 4px 0 0;
+        }
+
+        @media print {
+            body {
+                background: #fff;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
+            #exportPDF {
+                display: none;
+            }
+
+            .container {
+                box-shadow: none;
+                margin: 0;
+                border-radius: 0;
+                width: 100%;
+            }
+
+            @page {
+                size: A4;
+                margin: 10mm;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <button id="exportPDF">Export to PDF</button>
+
+    <div class="container">
+        <header>
+            <h1>HARDIK GANATRA</h1>
+            <h2>Senior Software Engineer</h2>
+            <div class="contact">
+                <span>📧 hardikganatra20@gmail.com</span>
+                <span>📞 9619544142</span>
+                <span>📍 Mumbai</span>
+                <span>🔗 <a href="https://www.linkedin.com/in/hardik-ganatra-5503a7172/" target="_blank"
+                        style="color:#93c5fd;">linkedin.com/in/hardik-ganatra-5503a7172</a></span>
+            </div>
+        </header>
+
+        <main>
+            <!-- Left Column -->
+            <div>
+                <h3>Work Experience</h3>
+
+                <div class="work-section">
+                    <h4>Senior Software Engineer — JP Morgan Chase</h4>
+                    <p>02/2022 — Present</p>
+                    <ul>
+                        <li><strong>Designed and implemented a scalable Micro-Frontend architecture</strong>, enabling
+                            faster time-to-market for shared features across multiple applications within the syndicate
+                            space, while significantly improving user experience and overall system efficiency.</li>
+                        <li><strong>Designed and developed an AG Grid Developer Tool package</strong> to streamline
+                            debugging and upgrade management for AG Grid implementations; received strong recognition
+                            from leadership and was <strong>approved for a patent</strong>.</li>
+                        <li><strong>Built an automated Salt (internal design system) migration solution</strong>
+                            leveraging context engineering to modernize legacy components and <strong>reduce developer
+                                effort by ~60%</strong>.</li>
+                        <li><strong>Led performance optimization initiatives</strong> across the application, mentoring
+                            teams on React best practices and resolving critical bottlenecks to improve scalability.
+                        </li>
+                        <li><strong>Authored and presented at Ignite Mumbai</strong> (AG Grid Dev Tool) and published a
+                            newsletter, reaching 80+ developers to drive adoption and standardization.</li>
+                    </ul>
+                </div>
+
+                <div class="work-section">
+                    <h4>Front-End Developer — Infosys</h4>
+                    <p>03/2021 — 02/2022</p>
+                    <ul>
+                        <li>Developed a reusable banking platform using React.js, designed to support multiple product
+                            lines and business needs across the organization.</li>
+                        <li>Hands-on experience with unit testing (Jest, React Testing Library) and state management
+                            (Redux, Context).</li>
+                        <li>Implemented TypeScript across React codebases for improved type safety.</li>
+                    </ul>
+                </div>
+
+                <div class="work-section">
+                    <h4>Front-End Developer — LTI (Larsen & Toubro Infotech)</h4>
+                    <p>06/2018 — 03/2021</p>
+                    <ul>
+                        <li>Core member of the IoT project for the world’s leading elevator manufacturer.</li>
+                        <li>Delivered reusable, responsive UI screens using React.js and JavaScript.</li>
+                        <li>Worked with Azure Functions and Service Bus Queue for backend integrations.</li>
+                        <li>Implemented LogRocket POC that improved end-to-end test efficiency.</li>
+                    </ul>
+                </div>
+
+                <h3>Education</h3>
+                <ul>
+                    <li><strong>BE - Electronics</strong>, Mumbai University — 8.4 CGPA (2014 - 2018)</li>
+                    <li><strong>12th (HSC)</strong>, TP Bhatia College — 78% (2012 - 2014)</li>
+                </ul>
+            </div>
+
+            <!-- Right Column -->
+            <div class="right-column">
+                <div>
+                    <h3>Skills</h3>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">React</span>
+                    <span class="tag">TypeScript</span>
+                    <span class="tag">HTML/CSS</span>
+                    <span class="tag">Unit Testing</span>
+                    <span class="tag">Performance Debugging</span>
+                </div>
+
+                <div>
+                    <h3>Achievements</h3>
+                    <span class="tag">Patent Approved (AG Grid Tool)</span><br />
+                    <span class="tag">Ignite Mumbai — Speaker</span><br />
+                    <span class="tag">Terraform Associate</span><br />
+                    <span class="tag">AWS Cloud Practitioner</span><br />
+                    <span class="tag">Azure Fundamentals (AZ-900)</span><br />
+                    <span class="tag">Azure IoT Developer (AZ-220)</span><br />
+                    <span class="tag">ThingWorx Developer</span>
+                </div>
+
+                <div>
+                    <h3>Interests</h3>
+                    <p>Playing and watching cricket</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- JS Library for PDF Export -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+
+    <!-- PDF Export Script -->
+    <script>
+        document.getElementById("exportPDF").addEventListener("click", () => {
+            const element = document.querySelector(".container");
+            const opt = {
+                margin: 0.2,
+                filename: 'Hardik_Ganatra_Resume.pdf',
+                image: { type: 'jpeg', quality: 0.98 },
+                html2canvas: { scale: 2, useCORS: true },
+                jsPDF: { unit: 'in', format: 'a4', orientation: 'portrait' }
+            };
+            html2pdf().set(opt).from(element).save();
+        });
+    </script>
+
+</body>
+
+</html>
